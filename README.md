@@ -1,8 +1,17 @@
-# Yutthapichai Chaiwong
+<h1 align="center">Hi, I'm Yutthapichai Chaiwong 👋</h1>
 
-**Senior Full-Stack Software Engineer | Backend, Cloud & IoT**
+<p align="center">
+  <strong>Senior Full-Stack Software Engineer</strong><br/>
+  Backend · Frontend · Cloud · IoT
+</p>
 
-Thailand · [Portfolio & Resume](https://next-mycv.vercel.app) · [Email](mailto:ch.yutthapichai@gmail.com)
+<p align="center">
+  <a href="https://next-mycv.vercel.app"><img alt="Portfolio & Resume" src="https://img.shields.io/badge/Portfolio%20%26%20Resume-2563eb?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:ch.yutthapichai@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-475569?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/poom-ytthpch"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center">Based in Thailand · Open to senior software engineering opportunities</p>
 
 ## About me
 
@@ -11,6 +20,27 @@ Full-stack software engineer with 5+ years of experience developing enterprise a
 My primary stack is TypeScript, Node.js, NestJS, React and Next.js. I focus on maintainability, reliability, performance and practical engineering solutions.
 
 ## Technical skills
+
+**Frontend & backend**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,nodejs,nestjs,python,graphql&theme=dark" />
+  <img alt="Frontend & backend: typescript, javascript, react, nextjs, nodejs, nestjs, python, graphql" src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,nodejs,nestjs,python,graphql&theme=light" />
+</picture>
+
+**Data & messaging**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq&theme=dark" />
+  <img alt="Data & messaging: postgres, mysql, mongodb, redis, kafka, rabbitmq" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq&theme=light" />
+</picture>
+
+**Cloud, tooling & embedded**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=azure,docker,kubernetes,githubactions,git,linux,cpp,arduino&theme=dark" />
+  <img alt="Cloud, tooling & embedded: azure, docker, kubernetes, githubactions, git, linux, cpp, arduino" src="https://skillicons.dev/icons?i=azure,docker,kubernetes,githubactions,git,linux,cpp,arduino&theme=light" />
+</picture>
 
 | Area | Technologies |
 | --- | --- |
@@ -56,6 +86,25 @@ Developed connected device and web platform functionality for sensor monitoring,
 ## AI & continuous learning
 
 I experiment with LLM integrations, MCP, agent workflows and AI-assisted software engineering, including code review, debugging and development automation. I treat these as exploratory skills alongside my established full-stack engineering experience.
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=poom-ytthpch&amp;show_icons=true&amp;rank_icon=github&amp;theme=github_dark&amp;hide_border=true" />
+  <img alt="GitHub activity statistics" src="https://github-readme-stats.vercel.app/api?username=poom-ytthpch&amp;show_icons=true&amp;rank_icon=github&amp;theme=default&amp;hide_border=true" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=poom-ytthpch&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true" />
+  <img alt="Top languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poom-ytthpch&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=poom-ytthpch&amp;theme=github-dark-blue&amp;hide_border=true" />
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=poom-ytthpch&amp;theme=default&amp;hide_border=true" />
+</picture>
+
+<sub>Public repository activity may not reflect work on private or enterprise projects.</sub>
 
 ---
 
