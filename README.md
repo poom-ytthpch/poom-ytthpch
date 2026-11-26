@@ -52,6 +52,12 @@ My primary stack is TypeScript, Node.js, NestJS, React and Next.js. I focus on m
 | Embedded & IoT | ESP32, ESP-IDF, FreeRTOS, LVGL, Modbus |
 | Engineering | System design, microservices, event-driven architecture, ETL, testing, observability |
 
+**Primary languages:** TypeScript and JavaScript (professional experience).
+
+**Additional languages:** Python and C/C++ (data processing and embedded systems).
+
+**Exploratory language:** Go — used in personal experiments and proof-of-concept projects, rather than as my primary professional stack.
+
 ## Selected professional experience
 
 ### Retail integration & data platform
@@ -77,13 +83,15 @@ Developed connected device and web platform functionality for sensor monitoring,
 | Project | Focus |
 | --- | --- |
 | [Personal portfolio](https://github.com/poom-ytthpch/next_mycv) | Career portfolio and resume built with Next.js |
-| [Modbus Console](https://github.com/poom-ytthpch/modbus-console) | Industrial communication tooling |
+| [Modbus Console](https://github.com/poom-ytthpch/modbus-console) | Experimental Go-based industrial communication tooling |
 | [SWS Application Template](https://github.com/poom-ytthpch/sws-application-template) | TypeScript application foundation |
 | [Doc Charge](https://github.com/poom-ytthpch/doc-charge) | EV charging software exploration |
 | [Concert Ticket](https://github.com/poom-ytthpch/concert-ticket) | Full-stack ticketing project |
 | [ESP32 MQTT Gateway](https://github.com/poom-ytthpch/esp32_mqtt_gateway) | Embedded connectivity and MQTT |
 
-## AI & continuous learning
+## AI, Go & continuous learning
+
+Alongside my professional stack, I explore Go through personal projects such as Modbus Console and Daiki AI Pass backend. These projects are learning experiments and proofs of concept, not claims of production-level Go expertise.
 
 I experiment with LLM integrations, MCP, agent workflows and AI-assisted software engineering, including code review, debugging and development automation. I treat these as exploratory skills alongside my established full-stack engineering experience.
 
@@ -95,8 +103,8 @@ I experiment with LLM integrations, MCP, agent workflows and AI-assisted softwar
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=poom-ytthpch&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true" />
-  <img alt="Top languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poom-ytthpch&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=poom-ytthpch&amp;layout=compact&amp;langs_count=8&amp;size_weight=0.5&amp;count_weight=0.5&amp;custom_title=Public%20Repository%20Languages&amp;theme=github_dark&amp;hide_border=true" />
+  <img alt="Top languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poom-ytthpch&amp;layout=compact&amp;langs_count=8&amp;size_weight=0.5&amp;count_weight=0.5&amp;custom_title=Public%20Repository%20Languages&amp;theme=default&amp;hide_border=true" />
 </picture>
 
 <picture>
@@ -104,7 +112,7 @@ I experiment with LLM integrations, MCP, agent workflows and AI-assisted softwar
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=poom-ytthpch&amp;theme=default&amp;hide_border=true" />
 </picture>
 
-<sub>Public repository activity may not reflect work on private or enterprise projects.</sub>
+**About these language statistics:** This chart reflects public repository code size and repository count (equally weighted), not professional experience or proficiency. Experimental Go projects can rank highly; my primary professional languages remain TypeScript and JavaScript. Private and enterprise work may not be represented.
 
 ---
 
